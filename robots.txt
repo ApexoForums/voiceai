@@ -17,5 +17,5 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://www.apexoac.com/sitemap.xml
-LLMs: https://www.apexoac.com/llms.txt
+Sitemap: https://voiceaisummit.tech/sitemap.xml
+LLMs: https://voiceaisummit.tech/llms.txt
