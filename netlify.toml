@@ -24,6 +24,12 @@
     X-Content-Type-Options = "nosniff"
 
 [[redirects]]
+  from = "https://voiceaisummit.tech/*"
+  to = "https://www.voiceaisummit.tech/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 404
